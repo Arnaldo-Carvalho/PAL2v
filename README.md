@@ -15,5 +15,5 @@ Repositório: https://eailab-ifsp.github.io/Paraconsistent-Lib
 PyPI: https://pypi.org/project/paraconsistent
 
 # Projeto Sistema IoT de monitoramento ambiental com filtro paraconsistente
-# Discente: Matheus Cardoso Medeiros (IFSP)
-https://github.com/matheuscardosomedeiros/iot-monitoramento-ambiental-lpa2v.git
+Discente: Matheus Cardoso Medeiros (IFSP)
+Repositório: https://github.com/matheuscardosomedeiros/iot-monitoramento-ambiental-lpa2v.git
