@@ -11,4 +11,9 @@ Disponível em: https://www.amazon.com.br/L%C3%B3gica-Paraconsistente-Anotada-Ev
 
 Repositório: https://eailab-ifsp.github.io/Paraconsistent-Lib
 
+
 PyPI: https://pypi.org/project/paraconsistent
+
+# Projeto Sistema IoT de monitoramento ambiental com filtro paraconsistente
+# Discente: Matheus Cardoso Medeiros (IFSP)
+https://github.com/matheuscardosomedeiros/iot-monitoramento-ambiental-lpa2v.git
